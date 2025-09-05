@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Accessibility focus-visible utility */
+.focus-ring:focus-visible {
+  @apply outline-none ring-2 ring-offset-2 ring-sky-400 ring-offset-white;
+}
+
+html, body, #root {
+  height: 100%;
+}
+
